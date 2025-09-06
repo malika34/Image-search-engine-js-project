@@ -1,0 +1,112 @@
+ body {
+     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+     margin: 0;
+     padding: 0;
+     background: linear-gradient(135deg, #141e30, #243b55);
+     color: #fff;
+     min-height: 100vh;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+ }
+
+ h1 {
+     margin: 30px 0 20px;
+     font-size: 2.5rem;
+     font-weight: bold;
+     text-shadow: 0px 0px 15px #00f2fe;
+ }
+
+ form {
+     display: flex;
+     gap: 10px;
+     margin-bottom: 20px;
+     width: 90%;
+     max-width: 600px;
+ }
+
+ #searchBox {
+     flex: 1;
+     padding: 12px 15px;
+     border-radius: 8px;
+     border: none;
+     outline: none;
+     font-size: 16px;
+ }
+
+ #searchBtn {
+     padding: 12px 25px;
+     font-size: 16px;
+     cursor: pointer;
+     border: none;
+     border-radius: 8px;
+     background: linear-gradient(135deg, #00f2fe, #4facfe);
+     color: #fff;
+     font-weight: bold;
+     transition: 0.3s;
+ }
+
+ #searchBtn:hover {
+     transform: scale(1.05);
+     background: linear-gradient(135deg, #4facfe, #00f2fe);
+ }
+
+ .image-container {
+     display: grid;
+     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+     gap: 15px;
+     width: 90%;
+     max-width: 1200px;
+     margin: 20px 0;
+ }
+
+ .card {
+     background: #1c2736;
+     border-radius: 12px;
+     overflow: hidden;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+     transition: transform 0.3s;
+ }
+
+ .card:hover {
+     transform: translateY(-5px);
+ }
+
+ .card img {
+     width: 100%;
+     height: 220px;
+     object-fit: cover;
+ }
+
+ .card p {
+     padding: 10px;
+     font-size: 14px;
+     color: #ccc;
+     text-align: left;
+ }
+
+ #showMore {
+     margin: 20px auto 40px;
+     display: none;
+     padding: 12px 25px;
+     font-size: 16px;
+     cursor: pointer;
+     border: none;
+     border-radius: 8px;
+     background: linear-gradient(135deg, #00f2fe, #4facfe);
+     color: #fff;
+     font-weight: bold;
+     transition: 0.3s;
+ }
+
+ #showMore:hover {
+     transform: scale(1.05);
+     background: linear-gradient(135deg, #4facfe, #00f2fe);
+ }
+
+ #message {
+     font-size: 18px;
+     color: #ff6b6b;
+     margin-top: 20px;
+     display: none;
+ }
